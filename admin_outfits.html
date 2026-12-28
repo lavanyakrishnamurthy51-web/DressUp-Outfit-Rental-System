@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Outfits - DressUp</title>
+    <link rel="stylesheet" href="/style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff5f8;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #b94e7c;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 13px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background: #b94e7c;
+            color: white;
+        }
+
+        a {
+            color: #b94e7c;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Manage Outfits</h1>
+
+        <p>View and manage all outfits in DressUp.</p>
+
+        <table>
+            <tr>
+                <th>Outfit ID</th>
+                <th>Outfit Name</th>
+                <th>Category</th>
+                <th>Price Per Day</th>
+                <th>Availability</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td colspan="6">
+                    Outfit information will appear here from MySQL.
+                </td>
+            </tr>
+        </table>
+
+        <a class="back" href="/admin.html">
+            Back to Admin Dashboard
+        </a>
+
+    </div>
+
+</body>
+</html>

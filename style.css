@@ -1,0 +1,364 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf7;
+    color: #333;
+}
+
+/* Navigation */
+
+header {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    color: #bd527a;
+}
+
+.logo span {
+    color: #f2a6bd;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #bd527a;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.login-btn,
+.register-btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.login-btn {
+    color: #bd527a;
+    border: 1px solid #bd527a;
+}
+
+.register-btn {
+    background-color: #bd527a;
+    color: white;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(120deg, #fce4ec, #fff1e8);
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #bd527a;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #70364e;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #bd527a;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-btn:hover,
+.register-btn:hover {
+    background-color: #963a60;
+}
+
+/* Features */
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2,
+.about h2,
+.contact h2 {
+    color: #70364e;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.feature-card h3 {
+    color: #bd527a;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+
+/* About */
+
+.about {
+    background-color: #fce4ec;
+    text-align: center;
+    padding: 60px 12%;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #70364e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Login and Register Pages */
+
+.login-section {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #fff1f5;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.login-box h2 {
+    color: #bd527a;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-box input,
+.login-box select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #bd527a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.login-box button:hover {
+    background: #963a60;
+}
+
+.login-box p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-box a {
+    color: #bd527a;
+    text-decoration: none;
+}
+
+/* Outfit Cards */
+
+.outfit-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 7%;
+}
+
+.outfit-card {
+    width: 280px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.outfit-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.outfit-card h3 {
+    margin: 15px 0 8px;
+    color: #70364e;
+}
+
+.outfit-card p {
+    margin: 8px 0;
+}
+
+.outfit-card a {
+    display: inline-block;
+    background: #bd527a;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Booking Form */
+
+.booking-section {
+    padding: 50px 20px;
+    background: #fff1f5;
+    min-height: 75vh;
+}
+
+.booking-box {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.booking-box input,
+.booking-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.booking-box button {
+    width: 100%;
+    padding: 13px;
+    background: #bd527a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+}

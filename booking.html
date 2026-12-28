@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DressUp - Booking</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>DressUp</h2>
+        <a href="/">Home</a>
+        <a href="/outfits.html">Outfits</a>
+        <a href="/login.html">Login</a>
+    </nav>
+
+    <div class="booking-container">
+        <h1>Book Your Outfit</h1>
+        <p>Choose your outfit and rental dates.</p>
+
+        <form action="/book" method="POST">
+
+            <label>Email Address</label>
+            <input type="email" name="email"
+                   placeholder="Enter your registered email"
+                   required>
+
+            <label>Select Outfit</label>
+            <select name="outfit_id" required>
+                <option value="">Choose an outfit</option>
+                <option value="1">Traditional Saree - ₹500/day</option>
+                <option value="2">Party Wear Gown - ₹700/day</option>
+                <option value="3">Designer Lehenga - ₹900/day</option>
+                <option value="4">Casual Dress - ₹400/day</option>
+                <option value="5">Wedding Outfit - ₹1000/day</option>
+                <option value="6">Designer Dress - ₹800/day</option>
+            </select>
+
+            <label>Rental Date</label>
+            <input type="date" name="rental_date" required>
+
+            <label>Return Date</label>
+            <input type="date" name="return_date" required>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

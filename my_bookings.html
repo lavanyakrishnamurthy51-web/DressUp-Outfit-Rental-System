@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Bookings - DressUp</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>DressUp</h2>
+        <a href="/">Home</a>
+        <a href="/outfits.html">Outfits</a>
+        <a href="/login.html">Login</a>
+    </nav>
+
+    <div class="booking-container">
+
+        <h1>My Bookings</h1>
+
+        <p>Enter your registered email to view your booking history.</p>
+
+        <form action="/my-bookings" method="GET">
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your registered email"
+                required
+            >
+
+            <button type="submit">View My Bookings</button>
+
+        </form>
+
+        <br>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+</body>
+</html>
